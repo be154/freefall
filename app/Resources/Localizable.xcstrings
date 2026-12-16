@@ -610,6 +610,23 @@
         }
       }
     },
+    "%@: in use" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@：使用中"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@：使用中"
+          }
+        }
+      }
+    },
     "%@: not allowed yet" : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -624,6 +641,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@，尚未允許"
+          }
+        }
+      }
+    },
+    "%@: selected" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@：已选择"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@：已選擇"
           }
         }
       }
@@ -709,6 +743,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已允許 %lld 項，共 3 項"
+          }
+        }
+      }
+    },
+    "%lld percent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "百分之 %lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "百分之 %lld"
           }
         }
       }
@@ -1010,6 +1061,40 @@
         }
       }
     },
+    "Add Anthropic key" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加 Anthropic 密钥"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加入 Anthropic 金鑰"
+          }
+        }
+      }
+    },
+    "Add Gemini key" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "添加 Gemini 密钥"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "加入 Gemini 金鑰"
+          }
+        }
+      }
+    },
     "Add note" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1044,6 +1129,23 @@
         }
       }
     },
+    "Agent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "智能体"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "代理"
+          }
+        }
+      }
+    },
     "Agree to what is sent first" : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -1062,6 +1164,24 @@
         }
       }
     },
+    "Agrees to what is sent and to whom, then goes on. Nothing is sent before this." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同意发送所列数据给指定接收方，然后继续。同意之前不会发送任何数据。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "同意將列出的資料傳給指定的接收者，然後繼續。同意前不會傳送任何資料。"
+          }
+        }
+      }
+    },
     "Agrees to what is sent and to whom, then goes to Permissions. Nothing is sent before this." : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -1076,6 +1196,41 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "同意將列出的資料傳給指定的接收者，然後前往「權限」。同意前不會傳送任何資料。"
+          }
+        }
+      }
+    },
+    "All allowed" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已全部允许"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已全部允許"
+          }
+        }
+      }
+    },
+    "All three steps done. Practice, optional." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三个步骤均已完成。练习为可选项。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "三個步驟均已完成。練習為選用項目。"
           }
         }
       }
@@ -1152,6 +1307,42 @@
         }
       }
     },
+    "Allowed ones fold away. Each button opens the right page in System Settings." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已允许的权限会自动折叠。每个按钮都会打开系统设置中的对应页面。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已允許的權限會自動收合。每個按鈕都會打開系統設定中的對應頁面。"
+          }
+        }
+      }
+    },
+    "Already on this Mac. Turns your speech into text here." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已在这台 Mac 上就绪，将在此本地把语音转为文字。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已在這部 Mac 上就緒，將在此本機把語音轉成文字。"
+          }
+        }
+      }
+    },
     "Also speak replies" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1204,6 +1395,24 @@
         }
       }
     },
+    "An API key, kept in the Keychain, or a model running on this Mac" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用保存在钥匙串中的 API 密钥，或在这台 Mac 上运行的本地模型"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用儲存在鑰匙圈中的 API 金鑰，或在這部 Mac 上執行的本機模型"
+          }
+        }
+      }
+    },
     "Answer" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1251,6 +1460,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "回覆會顯示在螢幕上。你可以選擇是否朗讀。"
+          }
+        }
+      }
+    },
+    "Anthropic lets only its own apps use a Claude plan. Add an Anthropic API key instead." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anthropic 仅允许其自家应用使用 Claude 订阅。请改用 Anthropic API 密钥。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anthropic 僅允許自家 App 使用 Claude 訂閱方案。請改用 Anthropic API 金鑰。"
           }
         }
       }
@@ -1394,6 +1620,24 @@
         }
       }
     },
+    "Asks %@ whether the key works (a free request, no screenshot), then saves it to the login Keychain" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向 %@ 验证密钥是否有效（免费请求，不附带屏幕截图），然后保存到登录钥匙串"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "向 %@ 驗證金鑰是否有效（免費請求，不附帶螢幕截圖），然後儲存到登入鑰匙圈"
+          }
+        }
+      }
+    },
     "Asks GitHub for a newer signed release and only tells you; nothing downloads without your OK. Off: Freefall checks only when you pick Check for Updates in the menu-bar icon's right-click menu." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1424,6 +1668,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "再次向 Codex CLI 查詢登入狀態"
+          }
+        }
+      }
+    },
+    "Asks the Codex, Claude and Antigravity command line tools again whether they are signed in" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新询问 Codex、Claude 和 Antigravity 命令行工具是否已登录"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新詢問 Codex、Claude 和 Antigravity 命令列工具是否已登入"
           }
         }
       }
@@ -1463,6 +1724,23 @@
         }
       }
     },
+    "Back online" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已恢复连接"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已恢復連線"
+          }
+        }
+      }
+    },
     "Background" : {
       "comment" : "Safety review: Preserve the difference between planning, acting and guiding.",
       "extractionState" : "manual",
@@ -1494,6 +1772,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "預設在背景執行。你可以隨時停止。"
+          }
+        }
+      }
+    },
+    "Background: acts for you" : {
+      "comment" : "Safety review: Preserve the difference between planning, acting and guiding.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "后台：为你执行操作"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "背景：為你執行操作"
           }
         }
       }
@@ -1675,6 +1971,23 @@
         }
       }
     },
+    "Can't reach the brain" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法连接后端服务"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法連線至後端服務"
+          }
+        }
+      }
+    },
     "Cancel" : {
       "comment" : "Safety review: Keep approval and cancellation unambiguous.",
       "extractionState" : "manual",
@@ -1689,6 +2002,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "取消"
+          }
+        }
+      }
+    },
+    "Cancel download" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消下载"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取消下載"
           }
         }
       }
@@ -1761,6 +2091,23 @@
         }
       }
     },
+    "ChatGPT plan: %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ChatGPT 订阅：%@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ChatGPT 訂閱方案：%@"
+          }
+        }
+      }
+    },
     "Check" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1813,6 +2160,40 @@
         }
       }
     },
+    "Check and save" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "验证并保存"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "驗證並儲存"
+          }
+        }
+      }
+    },
+    "Check and save key" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "验证并保存密钥"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "驗證並儲存金鑰"
+          }
+        }
+      }
+    },
     "Check for Updates…" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -1861,6 +2242,41 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "檢查搜尋結果"
+          }
+        }
+      }
+    },
+    "Checked with %@, then saved to the login Keychain, never to a file. Return does this." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先向 %@ 验证，再保存到登录钥匙串，绝不写入文件。按 Return 键即可执行。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "先向 %@ 驗證，再儲存到登入鑰匙圈，絕不寫入檔案。按 Return 鍵即可執行。"
+          }
+        }
+      }
+    },
+    "Checking" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在验证"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在驗證"
           }
         }
       }
@@ -2089,6 +2505,23 @@
         }
       }
     },
+    "Closed" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已收起"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已收合"
+          }
+        }
+      }
+    },
     "Cloud" : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -2103,6 +2536,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "雲端"
+          }
+        }
+      }
+    },
+    "Cloud speech to text: in use" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "云端语音转文字：使用中"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "雲端語音轉文字：使用中"
           }
         }
       }
@@ -2189,6 +2639,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Codex 目前使用 API 密鑰登入，未使用 ChatGPT 訂閱方案。請執行 codex login 並選擇 ChatGPT。"
+          }
+        }
+      }
+    },
+    "Configure manually" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "手动配置"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "手動設定"
           }
         }
       }
@@ -2331,6 +2798,23 @@
         }
       }
     },
+    "Could not check the key (no connection?). Save it anyway, or try again." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法验证此密钥（是否未联网？）。你可以先跳过验证保存，或稍后重试。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法驗證此金鑰（是否未連線？）。你可以先略過驗證儲存，或稍後重試。"
+          }
+        }
+      }
+    },
     "Could not copy" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2378,6 +2862,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "無法回復舊版本（%@）。未更動任何內容。"
+          }
+        }
+      }
+    },
+    "Could not reach the model" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无法连接到模型"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無法連線至模型"
           }
         }
       }
@@ -2660,6 +3161,23 @@
         }
       }
     },
+    "Done, but I could not confirm it" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已执行，但无法确认结果"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已執行，但無法確認結果"
+          }
+        }
+      }
+    },
     "Done. Your pointer never moved." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2711,6 +3229,23 @@
         }
       }
     },
+    "Download %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下载 %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下載 %@"
+          }
+        }
+      }
+    },
     "Download Freefall %@…" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2728,6 +3263,40 @@
         }
       }
     },
+    "Download progress" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下载进度"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下載進度"
+          }
+        }
+      }
+    },
+    "Downloading %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在下载 %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在下載 %@"
+          }
+        }
+      }
+    },
     "Downloading Freefall %@… %@" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -2741,6 +3310,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在下載 Freefall %@⋯ %@"
+          }
+        }
+      }
+    },
+    "Downloads %@ once from Hugging Face, checks every file, then keeps your voice on this Mac" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "从 Hugging Face 下载一次（%@），校验每个文件后，你的语音将留在这台 Mac 上"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "從 Hugging Face 下載一次（%@），驗證每個檔案後，你的語音將留在這部 Mac 上"
           }
         }
       }
@@ -3679,6 +4266,41 @@
         }
       }
     },
+    "Freefall can see, hear and act. Nothing more to do here." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 已获得查看、听取与操作权限，此处无需进一步设置。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 已取得檢視、聆聽與操作權限，此處無需進一步設定。"
+          }
+        }
+      }
+    },
+    "Freefall cannot use Antigravity yet. A Gemini API key works today." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 暂不支持直接调用 Antigravity。目前可使用 Gemini API 密钥。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 暫不支援直接呼叫 Antigravity。目前可使用 Gemini API 金鑰。"
+          }
+        }
+      }
+    },
     "Freefall command box" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3709,6 +4331,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Freefall 找不到後端服務。請在 Freefall 檔案夾中執行 make app"
+          }
+        }
+      }
+    },
+    "Freefall could not reach the brain after %lld tries (%@). Check Settings > Brain, or ask again to try once more." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 尝试 %lld 次后仍无法连接到后端服务（%@）。请检查“设置”>“后端服务”，或重新下达指令再试一次。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 嘗試 %lld 次後仍無法連線至後端服務（%@）。請檢查「設定」>「後端服務」，或重新下達指令再試一次。"
+          }
+        }
+      }
+    },
+    "Freefall could not reach the brain after %lld tries. Check Settings > Brain, or ask again to try once more." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 尝试 %lld 次后仍无法连接到后端服务。请检查“设置”>“后端服务”，或重新下达指令再试一次。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 嘗試 %lld 次後仍無法連線至後端服務。請檢查「設定」>「後端服務」，或重新下達指令再試一次。"
           }
         }
       }
@@ -3764,6 +4420,23 @@
         }
       }
     },
+    "Freefall is connected to the brain again. A task that was running when the connection dropped was stopped; ask again to run it." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 已重新连接到后端服务。断线时正在运行的任务已停止；如需执行请重新下达指令。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 已重新連線至後端服務。斷線時正在執行的任務已停止；如需執行請重新下達指令。"
+          }
+        }
+      }
+    },
     "Freefall is up to date." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3781,6 +4454,42 @@
         }
       }
     },
+    "Freefall lost its connection to the brain (%@). It is reconnecting by itself (try %lld of %lld). Nothing runs until it is back." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 与后端服务的连接已断开（%@），正在自动重连（第 %lld/%lld 次尝试）。恢复连接前不会执行任何操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 與後端服務的連線已中斷（%@），正在自動重新連線（第 %lld/%lld 次嘗試）。恢復連線前不會執行任何操作。"
+          }
+        }
+      }
+    },
+    "Freefall lost its connection to the brain. It is reconnecting by itself (try %lld of %lld). Nothing runs until it is back." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 与后端服务的连接已断开，正在自动重连（第 %lld/%lld 次尝试）。恢复连接前不会执行任何操作。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 與後端服務的連線已中斷，正在自動重新連線（第 %lld/%lld 次嘗試）。恢復連線前不會執行任何操作。"
+          }
+        }
+      }
+    },
     "Freefall note: %@" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -3794,6 +4503,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Freefall 便條：%@"
+          }
+        }
+      }
+    },
+    "Freefall only asks each tool whether it is signed in. It never opens their sign-in files." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 只会询问各工具是否已登录，绝不会打开它们的登录凭据文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Freefall 只會詢問各工具是否已登入，絕不會開啟它們的登入憑證檔案。"
           }
         }
       }
@@ -4179,6 +4906,40 @@
         }
       }
     },
+    "Goes to Voice" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前往语音"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前往語音"
+          }
+        }
+      }
+    },
+    "Goes to the next step" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前往下一步"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "前往下一步"
+          }
+        }
+      }
+    },
     "Goes to the previous step. Esc also goes back." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4210,6 +4971,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "引導"
+          }
+        }
+      }
+    },
+    "Guide: points, you click" : {
+      "comment" : "Safety review: Preserve the difference between planning, acting and guiding.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引导：指明位置，由你点击"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "引導：指明位置，由你點擊"
           }
         }
       }
@@ -4453,6 +5232,23 @@
         }
       }
     },
+    "I could not hear that" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未能听清语音"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未能聽清語音"
+          }
+        }
+      }
+    },
     "I understand" : {
       "comment" : "Safety review: Keep consent and the choice between one app and the whole screen explicit.",
       "extractionState" : "manual",
@@ -4679,6 +5475,24 @@
         }
       }
     },
+    "It asks first before sends, deletes, purchases, payments and passwords." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在发送、删除、购买、付款和处理密码前，会先询问你。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在傳送、刪除、購買、付款和處理密碼前，會先詢問你。"
+          }
+        }
+      }
+    },
     "It asks first only before sends, deletes, purchases, payments and passwords." : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -4710,6 +5524,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "模型負責規劃每一步。每個選項都會說明誰會收到你的資料。"
+          }
+        }
+      }
+    },
+    "It plans every step. Use an account already on this Mac, or set one up." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "它负责规划每一步操作。可使用这台 Mac 上已登录的账号，或手动设置一个。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "它負責規劃每一步操作。可使用這部 Mac 上已登入的帳號，或手動設定一個。"
           }
         }
       }
@@ -4869,6 +5700,42 @@
         }
       }
     },
+    "Key accepted and saved, but the company says it is over its limit or out of credit." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "密钥已通过验证并保存，但服务商提示已超出限额或余额不足。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "金鑰已通過驗證並儲存，但服務商提示已超出限額或餘額不足。"
+          }
+        }
+      }
+    },
+    "Key checked and saved in the Keychain." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "密钥已验证并保存到钥匙串中。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "金鑰已驗證並儲存到鑰匙圈中。"
+          }
+        }
+      }
+    },
     "Key saved in Keychain" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -4882,6 +5749,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "金鑰已儲存在鑰匙圈中"
+          }
+        }
+      }
+    },
+    "Key saved, not verified" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "密钥已保存，未验证"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "金鑰已儲存，未驗證"
           }
         }
       }
@@ -5216,6 +6101,40 @@
         }
       }
     },
+    "Looking for agents signed in on this Mac" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在查找这台 Mac 上已登录的智能体"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在尋找這部 Mac 上已登入的代理"
+          }
+        }
+      }
+    },
+    "Lost the brain. Reconnecting" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "后端服务断开，正在重连"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "後端服務斷線，正在重新連線"
+          }
+        }
+      }
+    },
     "Marked" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -5370,6 +6289,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "指揮中心"
+          }
+        }
+      }
+    },
+    "Mode" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模式"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模式"
           }
         }
       }
@@ -5581,6 +6517,23 @@
         }
       }
     },
+    "Next" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一步"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "下一步"
+          }
+        }
+      }
+    },
     "No brain to talk to: Live is off" : {
       "comment" : "Safety review: Live is off after a connection failure.",
       "extractionState" : "manual",
@@ -5599,6 +6552,24 @@
         }
       }
     },
+    "No download. Your voice goes with your request, to the companies you agreed to." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "无需下载。你的语音会随请求发送给你已同意的服务提供方。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無需下載。你的語音會隨要求傳送給你已同意的服務提供方。"
+          }
+        }
+      }
+    },
     "No search yet" : {
       "comment" : "Synthetic example for a UI preview.",
       "extractionState" : "manual",
@@ -5613,6 +6584,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "尚未搜尋"
+          }
+        }
+      }
+    },
+    "No signed-in agent found on this Mac. Set one up below." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未在这台 Mac 上找到已登录的智能体。请在下方设置。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未在這部 Mac 上找到已登入的代理。請在下方設定。"
           }
         }
       }
@@ -5771,6 +6759,24 @@
         }
       }
     },
+    "Not now? Continue, and turn them on later in Settings > Privacy. If macOS asks to quit and reopen, setup comes back here." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时不授权？可先继续，稍后在“设置”>“隐私”中开启。如果 macOS 要求退出并重新打开，设置会回到这里。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暫時不授權？可先繼續，稍後在「設定」>「隱私權」中開啟。如果 macOS 要求結束並重新打開，設定會回到這裡。"
+          }
+        }
+      }
+    },
     "Not reachable" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -5924,6 +6930,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你選擇的模型在這部 Mac 上執行，因此 App 專屬備註會留在本機。"
+          }
+        }
+      }
+    },
+    "Nothing downloads until you pick a model. You can continue without one and pick it later in Settings > Voice." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择模型前不会下载任何文件。你可以先跳过继续，稍后在“设置”>“语音”中选择。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇模型前不會下載任何檔案。你可以先繼續，稍後在「設定」>「語音」中選擇。"
           }
         }
       }
@@ -6102,6 +7126,24 @@
         }
       }
     },
+    "Ollama on this Mac. No key, no cloud. Install Ollama and pull the model once; Freefall never downloads it for you." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在这台 Mac 上运行 Ollama。无需密钥，不使用云服务。请先安装 Ollama 并拉取模型；Freefall 不会替你下载。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在這部 Mac 上執行 Ollama。無需金鑰，不使用雲端服務。請先安裝 Ollama 並下載模型；Freefall 不會替你下載。"
+          }
+        }
+      }
+    },
     "Ollama, on this Mac" : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -6155,6 +7197,23 @@
         }
       }
     },
+    "On-device speech is not part of this brain. Freefall.dmg includes it. You can still use the cloud." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "当前后端服务不含本地语音识别功能。Freefall.dmg 已包含此功能。你仍可使用云端语音识别。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "目前的後端服務不含裝置端語音辨識功能。Freefall.dmg 已包含此功能。你仍可使用雲端語音辨識。"
+          }
+        }
+      }
+    },
     "On-device speech is not part of this brain. Freefall.dmg includes it; for a source install with Python 3.12 or 3.13, run in the Freefall folder: make app" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -6168,6 +7227,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "目前的後端服務不含裝置端語音辨識功能。Freefall.dmg 已包含此功能。如果是使用 Python 3.12 或 3.13 從原始碼安裝，請在 Freefall 檔案夾中執行：make app"
+          }
+        }
+      }
+    },
+    "On-device speech needs Python 3.12 or 3.13 in this brain. You can still use the cloud, or set it up later in Settings > Voice." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "本地语音识别需要后端服务使用 Python 3.12 或 3.13。你仍可使用云端语音识别，或稍后在“设置”>“语音”中配置。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "裝置端語音辨識需要後端服務使用 Python 3.12 或 3.13。你仍可使用雲端語音辨識，或稍後在「設定」>「語音」中設定。"
           }
         }
       }
@@ -6555,6 +7631,24 @@
         }
       }
     },
+    "Optional. A practice app, right here; nothing on your Mac is touched." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可选。就在这里的练习应用里试试看，不会触碰你 Mac 上的任何内容。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選用。就在這裡的練習 App 中試試看，不會觸碰你 Mac 上的任何內容。"
+          }
+        }
+      }
+    },
     "Or try a dry run on your own screen" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -6744,6 +7838,24 @@
         }
       }
     },
+    "Pick a speech model to keep your voice on this Mac. Answers appear written on screen." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择本地语音模型可将语音留在这台 Mac 上。回答会以文字显示在屏幕上。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇裝置端語音模型可將語音留在這部 Mac 上。回答會以文字顯示在螢幕上。"
+          }
+        }
+      }
+    },
     "Pick an app" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -6775,6 +7887,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請在「設定」>「快速鍵」>「打開指令框」中另選快速鍵。"
+          }
+        }
+      }
+    },
+    "Pick your agent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "选择智能体"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "選擇代理"
           }
         }
       }
@@ -6982,6 +8111,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "葡萄牙文（巴西）"
+          }
+        }
+      }
+    },
+    "Practice" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "练习"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "練習"
+          }
+        }
+      }
+    },
+    "Practice, optional" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "练习（可选）"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "練習（選用）"
           }
         }
       }
@@ -7491,6 +8654,23 @@
         }
       }
     },
+    "Ran out of steps before finishing" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "步骤已用尽，未能完成"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "步驟已用盡，未能完成"
+          }
+        }
+      }
+    },
     "Rate" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -7555,6 +8735,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "最近的任務"
+          }
+        }
+      }
+    },
+    "Recommended · %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推荐 · %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "推薦 · %@"
           }
         }
       }
@@ -8044,6 +9241,23 @@
         }
       }
     },
+    "Save without checking" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "跳过验证并保存"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "略過驗證並儲存"
+          }
+        }
+      }
+    },
     "Saved in Keychain" : {
       "comment" : "Safety review: Keep the original permission, scope and conditions.",
       "extractionState" : "manual",
@@ -8058,6 +9272,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "已儲存至鑰匙圈"
+          }
+        }
+      }
+    },
+    "Saved in the Keychain, not verified: your custom base URL could not confirm the key." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已保存到钥匙串（未验证）：你的自定义接口地址无法确认此密钥。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已儲存到鑰匙圈（未驗證）：你的自訂端點網址無法確認此金鑰。"
           }
         }
       }
@@ -8092,6 +9324,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "將金鑰儲存在登入鑰匙圈中"
+          }
+        }
+      }
+    },
+    "Saves the key to the login Keychain without asking %@" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不向 %@ 验证，直接将密钥保存到登录钥匙串"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不向 %@ 驗證，直接將金鑰儲存到登入鑰匙圈"
           }
         }
       }
@@ -8163,6 +9413,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "螢幕擷取失敗，請嘗試重新連線。"
+          }
+        }
+      }
+    },
+    "Screen capture stopped" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "屏幕捕获已停止"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "螢幕擷取已停止"
           }
         }
       }
@@ -8456,6 +9723,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "只傳送一個 App 的視窗畫面，不傳送整個螢幕"
+          }
+        }
+      }
+    },
+    "Sends your voice with your request instead of keeping it on this Mac" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "将你的语音随请求发送，而不留在这台 Mac 上"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "將你的語音隨要求傳送，而不留在這部 Mac 上"
           }
         }
       }
@@ -8791,6 +10076,23 @@
         }
       }
     },
+    "Signed in on this Mac" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已在这台 Mac 上登录"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已在這部 Mac 上登入"
+          }
+        }
+      }
+    },
     "Six short steps. Change anything later in Settings." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -8907,6 +10209,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "用所選的聲音朗讀一句範例。無需麥克風。"
+          }
+        }
+      }
+    },
+    "Speech rate" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "语速"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "語速"
           }
         }
       }
@@ -9187,6 +10506,24 @@
         }
       }
     },
+    "Step %lld of %lld: %@, what is sent" : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第 %lld 步，共 %lld 步，%@，发送内容"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "第 %lld 步，共 %lld 步，%@，傳送內容"
+          }
+        }
+      }
+    },
     "Stop" : {
       "comment" : "Safety review: Keep the original permission, scope and conditions.",
       "extractionState" : "manual",
@@ -9272,6 +10609,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "請先停止目前的任務。Freefall 會重新啟動以安裝更新。"
+          }
+        }
+      }
+    },
+    "Stops the %@ download. Nothing half-downloaded is kept." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止下载 %@。不会保留未下载完成的文件。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止下載 %@。不會保留未下載完成的檔案。"
+          }
+        }
+      }
+    },
+    "Stuck on the same step, so I stopped" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卡在同一操作，已停止"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卡在同一步驟，已停止"
           }
         }
       }
@@ -9430,6 +10801,40 @@
         }
       }
     },
+    "That command did not run" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "该指令未执行"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "該指令未執行"
+          }
+        }
+      }
+    },
+    "That did not work" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "操作未能成功"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "操作未能成功"
+          }
+        }
+      }
+    },
     "The Demo model always runs as a dry run (or Guide): it plans and clicks nothing." : {
       "comment" : "Safety review: Preserve the current action, mode and timing.",
       "extractionState" : "manual",
@@ -9529,6 +10934,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "後端服務的 Python 環境不完整。請在 Freefall 檔案夾中執行 make app"
+          }
+        }
+      }
+    },
+    "The company refused this key. Check it and paste it again." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服务商拒绝了此密钥。请核对后重新粘贴。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "服務商拒絕了此金鑰。請確認後重新貼上。"
           }
         }
       }
@@ -9770,6 +11192,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ 的模型 ID。可直接使用預設值。"
+          }
+        }
+      }
+    },
+    "The model is busy or out of quota" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模型繁忙或额度不足"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模型忙碌或額度不足"
+          }
+        }
+      }
+    },
+    "The model refused the key" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模型拒绝了该密钥"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模型拒絕了該金鑰"
+          }
+        }
+      }
+    },
+    "The model took too long" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模型响应超时"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "模型回應逾時"
           }
         }
       }
@@ -10049,6 +11522,23 @@
         }
       }
     },
+    "Took too long, so I stopped" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "耗时过长，已停止"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "耗時過長，已停止"
+          }
+        }
+      }
+    },
     "Try %@ on your screen" : {
       "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
       "extractionState" : "manual",
@@ -10080,6 +11570,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "在自己的螢幕上模擬執行"
+          }
+        }
+      }
+    },
+    "Try again" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重试"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重試"
           }
         }
       }
@@ -10311,6 +11818,23 @@
         }
       }
     },
+    "Use" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用"
+          }
+        }
+      }
+    },
     "Use %@" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -10324,6 +11848,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "使用 %@"
+          }
+        }
+      }
+    },
+    "Use ChatGPT" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 ChatGPT"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用 ChatGPT"
           }
         }
       }
@@ -10342,6 +11883,23 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "改用隱私模式"
+          }
+        }
+      }
+    },
+    "Use cloud speech to text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用云端语音转文字"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用雲端語音轉文字"
           }
         }
       }
@@ -10643,6 +12201,23 @@
         }
       }
     },
+    "What happened" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "发生了什么"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "發生了什麼事"
+          }
+        }
+      }
+    },
     "What is sent" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -10835,6 +12410,23 @@
         }
       }
     },
+    "Your ChatGPT plan through the Codex CLI. No API key." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "通过 Codex CLI 使用你的 ChatGPT 订阅，无需 API 密钥。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "透過 Codex CLI 使用你的 ChatGPT 訂閱方案，無需 API 金鑰。"
+          }
+        }
+      }
+    },
     "Your ChatGPT subscription, through the Codex CLI. No API key." : {
       "extractionState" : "manual",
       "localizations" : {
@@ -11009,6 +12601,24 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "你的語音會隨要求一起傳送給上一頁列出的公司。"
+          }
+        }
+      }
+    },
+    "Your voice stays on this Mac. The text of what you say still goes to your model." : {
+      "comment" : "Safety review: keep permissions, settings, data destinations and conditions explicit.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的语音会留在这台 Mac 上，转写出的文字仍会发送给你选择的模型。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "你的語音會留在這部 Mac 上，轉錄出的文字仍會傳送給你選擇的模型。"
           }
         }
       }
